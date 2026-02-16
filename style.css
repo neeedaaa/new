@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 1280px;
+    height: 596px;
+    left: 1.77px;
+    border: 0.44px;
+    motion-rotation: -0deg;
+    margin-top: 30.1px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    width: 1162px;
+    height: 35.41px;
+    margin-top: 1.5rem;
+    margin-right: auto;
+    left: 61.96px;
+}
+
+img {
+    height: 24.46px;
+    width: 23.6px;
+    margin-top: 2.36px;
+    margin-left: 2.36px;
+    border-radius: 7px;
+}
+
+
+.news {
+    color: #444BFF;
+    align-items: center;
+
+}
+
+
+.log-in {
+    width: 100px;
+    height: 50px;
+    background-color: #444BFF;
+    color: white;
+    border-radius: 3.54px;
+    padding: 7.08px 21.24px 7.08px 21.24px;
+    gap: 4px;
+}
+
+.content img {
+    width: 53.11px;
+    height: 53.11px;
+    top: 122.16px;
+    left: 895.57px;
+    motion-rotation: 40.12deg;
+}
+
+.text{
+    width: 354px;
+    height: 52px;
+    top: 161.99px;
+    left: 460.3px;
+}
